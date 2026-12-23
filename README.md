@@ -27,7 +27,7 @@ Doubling the radius more than doubled the competition but added only one usable 
 |---|---|---|
 | Campus outlines (Unair, UKWMS, Ubaya) | OpenStreetMap | 8 |
 | Existing cafes | OpenStreetMap, via Overpass (ODbL) | 206 |
-| Candidate sites | Our own Google Street View observations, 1–2 Nov 2026 | 22 |
+| Candidate sites | Google Street View observations, 1–2 Nov 2026, collected with AI assistance and checked by Dharma | 22 |
 
 Each observed site keeps its panorama ID, imagery date and a link, so anyone can check it. The map also has an optional layer of **simulated** sites. It is labelled as simulated and is not used in the results above.
 

@@ -3,7 +3,7 @@ RINGKASAN HASIL ANALISIS SPASIAL - BUKA KAFE DEKAT KAMPUS SURABAYA
 Data dan CRS
 - Kampus: 8 kampus (Unair A/B/C, UKWMS Dinoyo/Kalijudan/Pakuwon, Ubaya Ngagel/Tenggilis), poligon dari OpenStreetMap.
 - Kafe eksisting: 206 titik kafe OpenStreetMap (Overpass API, ODbL).
-- Kandidat lahan: 22 titik observasi Google Street View (1-2 Nov 2026), sudah ditinjau tim.
+- Kandidat lahan: 22 titik observasi Google Street View (1-2 Nov 2026), dikumpulkan dengan bantuan AI, diverifikasi oleh Dharma.
 - Penyimpanan EPSG:4326 (WGS84); perhitungan jarak dan buffer di EPSG:32749 (UTM 49S, meter).
 
 Operasi GIS

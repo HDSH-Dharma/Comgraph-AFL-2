@@ -337,7 +337,7 @@ function parseCandidates(json) {
           ? 'Skenario Sintetis (Penempatan Spasial Acak)'
           : 'Skenario Sintetis (Simulasi Hipotetis)')
       : isSurvey
-        ? 'Observasi Street View (Diobservasi 1-2 Nov 2026; peninjauan tim tertunda; observasi Street View, bukan survei fisik lapangan)'
+        ? 'Observasi Street View (Diobservasi 1-2 Nov 2026; dikumpulkan dengan bantuan AI, diverifikasi oleh Dharma; observasi Street View, bukan survei fisik lapangan)'
         : (hasOsmProvenance && p.is_factual)
           ? 'Faktual OpenStreetMap (ODbL 1.0)'
           : 'Simulasi Akademik (Tanpa Provenans Faktual)';
